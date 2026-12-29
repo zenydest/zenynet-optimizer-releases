@@ -12,6 +12,9 @@ Aplicación para Windows que analiza tu equipo y tu red, recomienda ajustes, los
 - **Automático**: muestra sólo lo recomendado para tu equipo, con el valor actual y el nuevo.
 - **Manual**: ves todos los ajustes, con el motivo de cada uno, y elegís cuáles aplicar.
 - **Respaldo previo**: antes de tocar algo guarda cómo estaba. Si la conexión no vuelve, los cambios de Windows se deshacen solos.
+- **Resultado medido**: después de optimizar te dice si la conexión quedó mejor, igual o peor. Si quedó peor, ofrece revertir en el momento.
+- **Detector de cortes**: mide cada segundo mientras está encendido y anota cuándo se corta internet, cuánto dura y si falló tu red o el proveedor. Podés guardar un informe para adjuntar a un reclamo.
+- **Prueba de carga**: muestra cuánto se demora internet mientras se descarga o se sube, dónde se forma la espera y qué hacer. Usa servidores de Cloudflare y puede gastar hasta 750 MB: no la uses con datos móviles.
 - **Routers**: lee y ajusta el Wi-Fi en modelos compatibles. En el resto muestra una guía para hacerlo a mano.
 
 ## Antes de instalar
